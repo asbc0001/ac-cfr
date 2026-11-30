@@ -5,6 +5,7 @@ A game-theoretic poker solver platform written in Python, with optimised impleme
 The project also includes a deployed web application for playing hands against the trained solver policies.
 
 [Play the deployed web demo](https://ac-cfr-web-65ltbjsegq-nw.a.run.app/)
+[Not currently deployed]
 
 ## Technologies
 
